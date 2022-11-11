@@ -1,1 +1,1 @@
-This repo is maintained by William.Clements@autodesk.com
+This repo is maintained by william@clementsassociates.net
